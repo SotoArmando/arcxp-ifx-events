@@ -1,0 +1,4 @@
+{
+  "myHandlerOne": ["story:create", "story:update"],
+  "myHandlerTwo": ["story:delete"]
+}
